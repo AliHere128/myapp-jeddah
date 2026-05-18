@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/logo.png", "destination": "/logo.png" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>مركز صيانة الأجهزة المنزلية في جدة | خدمة فورية بالمنزل</title>
+    <meta name="description" content="أفضل خدمات صيانة وإصلاح الغسالات، الثلاجات، المكيفات، وغسالات الصحون في جدة. فنيين خبراء بقطع غيار أصلية وضمان معتمد.">
+    <meta name="keywords" content="صيانة غسالات في جدة, صيانة ثلاجات في جدة, صيانة مكيفات في جدة, تصليح غسالات سامسونج, صيانة ثلاجات ال جي">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --navy: #0a1628;
+            --navy-mid: #112244;
+            --royal: #1a3a7c;
+            --accent: #e8a020;
+            --accent-light: #f5c842;
+            --green: #25D366;
+            --white: #ffffff;
+            --off-white: #f5f7fc;
+            --muted: #8a95a8;
+            --card-bg: #ffffff;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: var(--off-white);
+            color: var(--navy);
+            line-height: 1.7;
+            padding-bottom: 64px; /* sticky bar height */
+            overflow-x: hidden;
+        }
+
+        /* ─── HEADER ─── */
+        header {
+            background: var(--navy);
+            padding: 0 4%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 62px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            min-width: 0;
+        }
+
+        .logo-icon {
+            width: 38px;
+            height: 38px;
+            min-width: 38px;
+            background: var(--accent);
+            border-radius: 9px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+
+        .logo-text {
+            color: var(--white);
+            font-family: 'Cairo', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            line-height: 1.3;
+            overflow: hidden;
+        }
+
+        .logo-text span {
+            display: block;
+            color: var(--accent);
+            font-size: 11px;
+            font-weight: 400;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .header-call {
+            background: var(--accent);
+            color: var(--navy);
+            padding: 8px 16px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 14px;
+            font-family: 'Cairo', sans-serif;
+            white-space: nowrap;
+            flex-shrink: 0;
+            transition: background 0.2s;
+        }
+
+        .header-call:hover { background: var(--accent-light); }
+
+        /* ─── HERO ─── */
+        .hero {
+            background: var(--navy);
+            position: relative;
+            overflow: hidden;
+            padding: 48px 5% 44px;
+            text-align: center;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: 
+                radial-gradient(ellipse at 80% 20%, rgba(26,58,124,0.8) 0%, transparent 60%),
+                radial-gradient(ellipse at 20% 80%, rgba(232,160,32,0.15) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .hero > * { position: relative; z-index: 1; }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(255,60,60,0.45);
+            color: rgba(255,255,255,0.88);
+            padding: 7px 18px 7px 14px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 18px;
+            animation: fadeDown 0.6s ease both;
+        }
+
+        .blink-dot {
+            width: 10px;
+            height: 10px;
+            min-width: 10px;
+            background: #ff3c3c;
+            border-radius: 50%;
+            animation: blink 1.2s ease-in-out infinite;
+            box-shadow: 0 0 6px #ff3c3c;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; box-shadow: 0 0 6px #ff3c3c; }
+            50%       { opacity: 0.15; box-shadow: none; }
+        }
+
+        .hero h2 {
+            font-family: 'Cairo', sans-serif;
+            font-weight: 900;
+            font-size: clamp(22px, 6vw, 46px);
+            color: var(--white);
+            margin-bottom: 14px;
+            line-height: 1.35;
+            animation: fadeDown 0.7s ease 0.1s both;
+        }
+
+        .hero h2 em {
+            font-style: normal;
+            color: var(--accent);
+        }
+
+        .hero p {
+            font-size: clamp(13px, 3.5vw, 17px);
+            color: rgba(255,255,255,0.75);
+            max-width: 680px;
+            margin: 0 auto 28px;
+            animation: fadeDown 0.7s ease 0.2s both;
+        }
+
+        .cta-row {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            animation: fadeDown 0.7s ease 0.3s both;
+        }
+
+        .btn {
+            padding: 13px 24px;
+            font-size: 16px;
+            font-weight: 800;
+            font-family: 'Cairo', sans-serif;
+            border-radius: 8px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            white-space: nowrap;
+        }
+
+        .btn:active { transform: scale(0.97); }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,0.25); }
+
+        .btn-call { background: var(--accent); color: var(--navy); }
+        .btn-wa   { background: var(--green);  color: var(--white); }
+
+        /* ─── STATS STRIP ─── */
+        .stats-strip {
+            background: var(--royal);
+            padding: 18px 4%;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0;
+        }
+
+        .stat {
+            text-align: center;
+            padding: 10px 6px;
+            border-left: 1px solid rgba(255,255,255,0.15);
+        }
+
+        .stat:last-child { border-left: none; }
+
+        .stat-num {
+            font-family: 'Cairo', sans-serif;
+            font-size: clamp(18px, 5vw, 28px);
+            font-weight: 900;
+            color: var(--accent);
+            display: block;
+            line-height: 1;
+        }
+
+        .stat-label {
+            font-size: clamp(9px, 2.5vw, 12px);
+            color: rgba(255,255,255,0.7);
+            margin-top: 4px;
+            line-height: 1.3;
+        }
+
+        /* ─── SECTION HEAD ─── */
+        .section-head {
+            text-align: center;
+            padding: 44px 5% 28px;
+        }
+
+        .section-label {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--accent);
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .section-head h3 {
+            font-family: 'Cairo', sans-serif;
+            font-size: clamp(20px, 4.5vw, 32px);
+            font-weight: 900;
+            color: var(--navy);
+        }
+
+        .section-head p {
+            color: var(--muted);
+            font-size: 14px;
+            margin-top: 6px;
+        }
+
+        /* ─── SERVICES ─── */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 16px;
+            padding: 0 4% 44px;
+        }
+
+        .service-card {
+            background: var(--card-bg);
+            border-radius: 14px;
+            padding: 22px 20px;
+            box-shadow: 0 2px 12px rgba(10,22,40,0.07);
+            border-top: 4px solid transparent;
+            transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 28px rgba(10,22,40,0.12);
+            border-top-color: var(--accent);
+        }
+
+        .card-img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 16px;
+            display: block;
+        }
+
+        .service-card h4 {
+            font-family: 'Cairo', sans-serif;
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+
+        .service-card p {
+            font-size: 13px;
+            color: var(--muted);
+            margin-bottom: 16px;
+            line-height: 1.65;
+        }
+
+        .card-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--royal);
+            font-weight: 700;
+            font-size: 14px;
+            text-decoration: none;
+            transition: color 0.2s;
+            padding: 9px 16px;
+            background: rgba(26,58,124,0.07);
+            border-radius: 7px;
+            width: 100%;
+            justify-content: center;
+        }
+
+        .card-link:hover { color: var(--accent); background: rgba(232,160,32,0.1); }
+
+        /* ─── BRANDS ─── */
+        .brands-section {
+            background: var(--navy);
+            padding: 44px 4%;
+            text-align: center;
+        }
+
+        .brands-section h3 {
+            font-family: 'Cairo', sans-serif;
+            font-size: clamp(18px, 4vw, 24px);
+            font-weight: 800;
+            color: var(--white);
+            margin-bottom: 6px;
+        }
+
+        .brands-section p {
+            color: rgba(255,255,255,0.55);
+            font-size: 13px;
+            margin-bottom: 22px;
+        }
+
+        .brands-row {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .brand-pill {
+            background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(255,255,255,0.12);
+            color: rgba(255,255,255,0.85);
+            padding: 8px 16px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: background 0.2s, border-color 0.2s;
+            cursor: default;
+        }
+
+        .brand-pill:hover {
+            background: rgba(232,160,32,0.15);
+            border-color: var(--accent);
+            color: var(--accent-light);
+        }
+
+        /* ─── WHY US ─── */
+        .why-section {
+            padding: 44px 4% 50px;
+            background: var(--off-white);
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+            margin-top: 28px;
+        }
+
+        .why-item {
+            background: white;
+            border-radius: 12px;
+            padding: 20px 16px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            transition: transform 0.2s;
+        }
+
+        .why-item:hover { transform: translateY(-3px); }
+
+        .why-icon { font-size: 26px; }
+
+        .why-item h5 {
+            font-family: 'Cairo', sans-serif;
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--navy);
+        }
+
+        .why-item p {
+            font-size: 12px;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        /* ─── CTA BAND ─── */
+        .cta-band {
+            background: linear-gradient(135deg, var(--royal), var(--navy-mid));
+            padding: 50px 5%;
+            text-align: center;
+        }
+
+        .cta-band h3 {
+            font-family: 'Cairo', sans-serif;
+            font-size: clamp(20px, 5vw, 34px);
+            font-weight: 900;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .cta-band p {
+            color: rgba(255,255,255,0.7);
+            margin-bottom: 24px;
+            font-size: 15px;
+        }
+
+        .phone-big {
+            font-family: 'Cairo', sans-serif;
+            font-size: clamp(26px, 8vw, 46px);
+            font-weight: 900;
+            color: var(--accent);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 24px;
+            letter-spacing: 1px;
+            direction: ltr;
+        }
+
+        /* ─── STICKY BAR ─── */
+        .sticky-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            z-index: 2000;
+            height: 58px;
+            box-shadow: 0 -3px 16px rgba(0,0,0,0.25);
+        }
+
+        .sticky-bar a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            color: white;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 16px;
+            font-family: 'Cairo', sans-serif;
+            transition: filter 0.2s;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .sticky-bar a:active { filter: brightness(0.9); }
+        .s-call { background: var(--royal); }
+        .s-wa   { background: var(--green); }
+
+        /* ─── FOOTER ─── */
+        footer {
+            background: var(--navy);
+            padding: 18px 5%;
+            text-align: center;
+            color: rgba(255,255,255,0.35);
+            font-size: 12px;
+        }
+
+        footer p + p { margin-top: 5px; }
+
+        /* ─── ANIMATIONS ─── */
+        @keyframes fadeDown {
+            from { opacity: 0; transform: translateY(-16px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ─── MOBILE OVERRIDES (≤480px) ─── */
+        @media (max-width: 480px) {
+            /* Header */
+            .logo-text { display: none; }
+            .logo-icon { width: 34px; height: 34px; font-size: 18px; border-radius: 8px; }
+            .header-call { padding: 8px 12px; font-size: 13px; }
+
+            /* Hero */
+            .hero { padding: 36px 5% 36px; }
+            .hero-badge { font-size: 11px; padding: 5px 13px; }
+            .cta-row { flex-direction: column; align-items: stretch; }
+            .btn { justify-content: center; font-size: 15px; padding: 14px 20px; }
+
+            /* Stats */
+            .stats-strip { grid-template-columns: repeat(2, 1fr); }
+            .stat { border-left: none; border-bottom: 1px solid rgba(255,255,255,0.1); }
+            .stat:nth-child(odd) { border-left: 1px solid rgba(255,255,255,0.1) !important; }
+            .stat:last-child,
+            .stat:nth-last-child(2):nth-child(odd) { border-bottom: none; }
+
+            /* Services */
+            .services-grid { grid-template-columns: 1fr; gap: 14px; padding: 0 4% 36px; }
+            .card-img { height: 180px; }
+
+            /* Why grid stays 2-col on mobile for compact look */
+            .why-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+            .why-item { padding: 16px 13px; }
+            .why-icon { font-size: 22px; }
+            .why-item h5 { font-size: 13px; }
+            .why-item p { font-size: 11px; }
+
+            /* CTA */
+            .cta-band { padding: 40px 5%; }
+            .cta-band .cta-row { flex-direction: column; align-items: stretch; }
+
+            /* Sticky */
+            .sticky-bar { height: 56px; }
+            .sticky-bar a { font-size: 15px; }
+        }
+
+        /* ─── SMALL TABLET (481–768px) ─── */
+        @media (min-width: 481px) and (max-width: 768px) {
+            .services-grid { grid-template-columns: 1fr 1fr; }
+            .why-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        /* Touch-friendly tap targets */
+        @media (hover: none) {
+            .card-link { padding: 12px 16px; }
+            .brand-pill { padding: 10px 18px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <img src="logo.png" style="width:46px; height:46px; object-fit:contain; border-radius:8px; background:white; padding:3px;">
+            <div class="logo-text">
+                مركز صيانة الأجهزة المنزلية
+                <span>جدة — خدمة فورية بالمنزل</span>
+            </div>
+        </div>
+        <a href="tel:0552017263" class="header-call">📞 0552017263</a>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-badge"><span class="blink-dot"></span>فنيون معتمدون · ضمان على الخدمة</div>
+        <h2><em>صيانة ثلاجات وغسالات ومكيفات</em><br>في جدة — فورية وبالمنزل</h2>
+        <p>مركز صيانة احترافي يقدم خدمات إصلاح الأجهزة المنزلية في جميع أحياء جدة بفنيين خبراء وقطع غيار أصلية. نصل إليك خلال ساعات.</p>
+        <div class="cta-row">
+            <a href="tel:0552017263" class="btn btn-call">📞 اتصل الآن</a>
+            <a href="https://wa.me/966552017263" class="btn btn-wa">💬 واتساب مباشر</a>
+        </div>
+    </section>
+
+    <!-- STATS STRIP -->
+    <div class="stats-strip">
+        <div class="stat">
+            <span class="stat-num">+10k</span>
+            <div class="stat-label">عميل راضٍ</div>
+        </div>
+        <div class="stat">
+            <span class="stat-num">24/7</span>
+            <div class="stat-label">خدمة مستمرة</div>
+        </div>
+        <div class="stat">
+            <span class="stat-num">90دق</span>
+            <div class="stat-label">متوسط الوصول</div>
+        </div>
+        <div class="stat">
+            <span class="stat-num" style="direction:ltr;display:block;">1 سنة</span>
+            <div class="stat-label">ضمان الإصلاح</div>
+        </div>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="section-head">
+        <div class="section-label">خدماتنا</div>
+        <h3>حلول صيانة شاملة لجميع أجهزتك</h3>
+        <p>نغطي جميع أنواع الأعطال لكل جهاز منزلي بكفاءة واحترافية</p>
+    </div>
+
+    <div class="services-grid">
+        <div class="service-card">
+            <img class="card-img" src="https://plus.unsplash.com/premium_photo-1661342474567-f84bb6959d9f?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="صيانة غسالات" onerror="this.style.display='none'">
+            <h4>صيانة غسالات ومجففات</h4>
+            <p>تصليح غسالات أوتوماتيك وعادية في المنزل. حلول فورية لأعطال عدم الدوران، تسريب المياه، والأعطال الكهربائية بقطع غيار أصلية.</p>
+            <a href="tel:0552017263" class="card-link">اطلب فني الآن ←</a>
+        </div>
+
+        <div class="service-card">
+            <img class="card-img" src="https://plus.unsplash.com/premium_photo-1661342490985-26da70d07a52?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="صيانة ثلاجات" onerror="this.style.display='none'">
+            <h4>صيانة ثلاجات وفريزرات</h4>
+            <p>إصلاح جميع أعطال الثلاجات والمجمدات، شحن فريون، تصليح الضاغط والموتور مع ضمان معتمد على كل عملية إصلاح.</p>
+            <a href="tel:0552017263" class="card-link">اطلب مهندس ثلاجات ←</a>
+        </div>
+
+        <div class="service-card">
+            <img class="card-img" src="https://plus.unsplash.com/premium_photo-1682126009570-3fe2399162f7?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="صيانة مكيفات" onerror="this.style.display='none'">
+            <h4>صيانة وتنظيف مكيفات</h4>
+            <p>تنظيف وغسيل سبليت وشباك، تعبئة فريون، وحل مشاكل ضعف التبريد فوراً في جميع أحياء جدة بكفاءة عالية.</p>
+            <a href="tel:0552017263" class="card-link">اطلب فني مكيفات ←</a>
+        </div>
+
+        <div class="service-card">
+            <img class="card-img" src="https://images.unsplash.com/photo-1620568400263-6f1cf95b9e30?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="صيانة غسالات صحون" onerror="this.style.display='none'">
+            <h4>صيانة غسالات صحون</h4>
+            <p>تصليح غسالات الأطباق بكفاءة عالية وأقل التكاليف مع توفير قطع الغيار الأصلية وضمان على الأجزاء المستبدلة.</p>
+            <a href="tel:0552017263" class="card-link">اطلب صيانة فورية ←</a>
+        </div>
+    </div>
+
+    <!-- BRANDS -->
+    <div class="brands-section">
+        <h3>متخصصون في أشهر الماركات العالمية</h3>
+        <p>فنيون مدربون على التعامل مع أعطال كافة العلامات التجارية الكبرى</p>
+        <div class="brands-row">
+            <span class="brand-pill">سامسونج Samsung</span>
+            <span class="brand-pill">ال جي LG</span>
+            <span class="brand-pill">توشيبا Toshiba</span>
+            <span class="brand-pill">جنرال General</span>
+            <span class="brand-pill">دايو Daewoo</span>
+            <span class="brand-pill">ويرلبول Whirlpool</span>
+            <span class="brand-pill">بوش Bosch</span>
+            <span class="brand-pill">ميديا Midea</span>
+            <span class="brand-pill">هاير Haier</span>
+            <span class="brand-pill">زانوسي Zanussi</span>
+        </div>
+    </div>
+
+    <!-- WHY US -->
+    <div class="why-section">
+        <div class="section-head" style="padding-top:0; padding-bottom:0;">
+            <div class="section-label">لماذا نحن</div>
+            <h3>مزايا تجعلنا الخيار الأول في جدة</h3>
+        </div>
+        <div class="why-grid">
+            <div class="why-item">
+                <div class="why-icon">🚀</div>
+                <h5>خدمة فورية سريعة</h5>
+                <p>نصل إليك خلال 90 دقيقة في أي حي من أحياء جدة على مدار اليوم.</p>
+            </div>
+            <div class="why-item">
+                <div class="why-icon">🔩</div>
+                <h5>قطع غيار أصلية 100%</h5>
+                <p>نستخدم قطع غيار أصلية معتمدة لضمان أطول عمر ممكن للجهاز بعد الإصلاح.</p>
+            </div>
+            <div class="why-item">
+                <div class="why-icon">🛡️</div>
+                <h5>ضمان حقيقي</h5>
+                <p>نضمن على كل عملية إصلاح لمدة سنة كاملة. إن عادت المشكلة نعود مجاناً.</p>
+            </div>
+            <div class="why-item">
+                <div class="why-icon">💳</div>
+                <h5>أسعار شفافة</h5>
+                <p>لا رسوم مخفية. نقدم تقديراً واضحاً بالسعر قبل بدء أي عمل.</p>
+            </div>
+            <div class="why-item">
+                <div class="why-icon">👨‍🔧</div>
+                <h5>فنيون مؤهلون</h5>
+                <p>فريقنا حاصل على شهادات تدريب معتمدة من كبرى الشركات.</p>
+            </div>
+            <div class="why-item">
+                <div class="why-icon">🌙</div>
+                <h5>متاحون 24 ساعة</h5>
+                <p>لا تنتظر حتى الصباح. خدمتنا متاحة طوال الليل وأيام العطل.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA BAND -->
+    <div class="cta-band">
+        <h3>هل جهازك يحتاج إصلاحاً؟</h3>
+        <p>تواصل معنا الآن واحصل على تشخيص فوري وعرض سعر مجاني</p>
+        <a href="tel:0552017263" class="phone-big">0552017263</a>
+        <div class="cta-row">
+            <a href="tel:0552017263" class="btn btn-call">📞 اتصل الآن مجاناً</a>
+            <a href="https://wa.me/966552017263" class="btn btn-wa">💬 واتساب</a>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 مركز صيانة الأجهزة المنزلية بجدة · جميع الحقوق محفوظة</p>
+        <p style="margin-top:6px;">نخدم جميع أحياء جدة · الروضة · السلامة · النزهة · حراء · الفيصلية · الزهراء وأكثر</p>
+    </footer>
+
+    <!-- STICKY BAR -->
+    <div class="sticky-bar">
+        <a href="tel:0552017263" class="s-call">📞 اتصل الآن</a>
+        <a href="https://wa.me/966552017263" class="s-wa">💬 واتساب</a>
+    </div>
+
+</body>
+</html>
